@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pronto - Fast Local Delivery</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">🚀 Pronto</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="dashboard.html">Merchant Portal</a>
+      
+      <!-- BUG #5: Unlabeled icon button for cart -->
+      <button class="btn" style="background:none; border:none; padding:0; margin-left:1rem; cursor:pointer;">
+        <svg width="24" height="24" fill="none" stroke="#111827" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 0a2 2 0 100 4 2 2 0 000-4z"></path>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Featured Restaurants</h1>
+    
+    <!-- BUG #8: Hero image missing alt text -->
+    <div style="margin-bottom: 2rem;">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1000&q=80" style="width:100%; height:250px; object-fit:cover; border-radius:8px;">
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <h3>Mario's Authentic Pasta</h3>
+        <p>Italian • 20-30 min</p>
+        <!-- BUG #7: Generic link text without aria context -->
+        <a href="menu.html" class="btn">View Details</a>
+      </div>
+
+      <div class="card">
+        <h3>Taco Fiesta</h3>
+        <p>Mexican • 15-25 min</p>
+        <!-- BUG #7: Generic link text without aria context -->
+        <a href="menu.html" class="btn">View Details</a>
+      </div>
+
+      <div class="card">
+        <h3>Green Bowl Co.</h3>
+        <p>Healthy • 10-20 min</p>
+        <!-- BUG #7: Generic link text without aria context -->
+        <a href="menu.html" class="btn">View Details</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

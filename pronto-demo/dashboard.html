@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pronto - Merchant Portal</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">🚀 Pronto Merchant</a>
+  </header>
+
+  <main class="container">
+    <h2>Mario's Authentic Pasta - Control Panel</h2>
+
+    <div class="card" style="display:flex; justify-content:space-between; align-items:center; margin-top:1.5rem;">
+      <div>
+        <h3 style="margin:0;">Store Status</h3>
+        <p id="store-status-text" style="margin:0.2rem 0 0 0; color:var(--text-muted);">Accepting Orders</p>
+      </div>
+
+      <!-- BUG #6: Non-semantic <div> used as toggle instead of <button role="switch"> or input checkbox -->
+      <div id="store-switch" class="custom-switch active" onclick="toggleStoreStatus()">
+        <div class="custom-switch-handle"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

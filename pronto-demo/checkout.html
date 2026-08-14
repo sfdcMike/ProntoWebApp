@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pronto - Checkout</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">🚀 Pronto</a>
+  </header>
+
+  <main class="container" style="max-width: 500px;">
+    <h2>Complete Your Order</h2>
+    
+    <form style="display:flex; flex-direction:column; gap: 1rem;">
+      <h3>Payment Details</h3>
+      
+      <!-- BUG #1: Inputs rely solely on placeholders; missing explicit <label> tags -->
+      <input type="text" id="card-name" placeholder="Cardholder Name" style="padding:0.8rem; border:1px solid var(--border); border-radius:6px;">
+      <input type="text" id="card-number" placeholder="Card Number (16 digits)" style="padding:0.8rem; border:1px solid var(--border); border-radius:6px;">
+      
+      <div style="display:flex; gap: 1rem;">
+        <input type="text" id="card-exp" placeholder="MM/YY" style="flex:1; padding:0.8rem; border:1px solid var(--border); border-radius:6px;">
+        <input type="text" id="card-cvv" placeholder="CVV" style="flex:1; padding:0.8rem; border:1px solid var(--border); border-radius:6px;">
+      </div>
+
+      <a href="tracker.html" class="btn" style="text-align:center; margin-top:1rem;">Place Order ($14.99)</a>
+    </form>
+  </main>
+</body>
+</html>

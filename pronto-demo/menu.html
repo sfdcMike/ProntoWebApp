@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pronto - Mario's Authentic Pasta</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">🚀 Pronto</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="checkout.html">Checkout</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Mario's Authentic Pasta</h2>
+    <button class="btn" onclick="openModal()" style="margin-bottom: 1rem;">View Today's Promo</button>
+
+    <div class="card-grid">
+      <div class="card">
+        <h3>Spaghetti Carbonara</h3>
+        <!-- BUG #2: Low contrast price badge -->
+        <p><span class="badge-promo">$14.99 - Chef's Special</span></p>
+        <p>Rich creamy sauce with pancetta and fresh parmesan.</p>
+        <a href="checkout.html" class="btn">Add to Order</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- BUG #3: Promo Modal missing keyboard traps, esc key, and aria-label on close button -->
+  <div id="promoModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">✕</span>
+      <h3>15% Off Your First Order!</h3>
+      <p>Use code <strong>PRONTO15</strong> at checkout.</p>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
